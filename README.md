@@ -9,6 +9,18 @@ The application combines a Python FastAPI backend, PostgreSQL database and React
 Project status: Active development
 Primary focus: Backend development, REST APIs, database integration and data ingestion.
 
+## Application Screenshots
+
+### DataJobs Hub Dashboard
+
+![DataJobs Hub Dashboard](docs/screenshots/datajobs-dashboard.png)
+
+### FastAPI Interactive API Documentation
+
+![DataJobs Hub API Documentation](docs/screenshots/datajobs-api-docs.png)
+
+---
+
 Project Overview
 
 Finding relevant entry-level and experienced opportunities in South Africa's data industry can involve searching across multiple platforms.
