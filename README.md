@@ -1,4 +1,4 @@
-﻿# DataJobs Hub ðŸ‡¿ðŸ‡¦
+﻿# DataJobs Hub | South African Data Careers
 
 ### South African Data Analytics & Data Engineering Job Aggregator
 
