@@ -206,20 +206,21 @@ cd datajobs-hub
 
 2. Configure environment variables
 
-Create a .env file in the project root.
+Copy the example environment file:
 
-Configure the following variables using your own local credentials:
+Copy-Item .env.example .env
 
-POSTGRES_DB=datajobs_hub
-POSTGRES_USER=datajobs
-POSTGRES_PASSWORD=YOUR_DATABASE_PASSWORD
+Open the root .env file and replace the placeholder values with your own local database and Adzuna credentials.
 
-DATABASE_URL=postgresql+psycopg://datajobs:URL_ENCODED_PASSWORD@localhost:5433/datajobs_hub
+The configuration includes:
 
-ADZUNA_APP_ID=YOUR_ADZUNA_APP_ID
-ADZUNA_APP_KEY=YOUR_ADZUNA_APP_KEY
+PostgreSQL database settings
 
-URL-encode special characters in the password used inside DATABASE_URL.
+SQLAlchemy DATABASE_URL
+
+Adzuna API credentials
+
+URL-encode special characters in the database password used inside DATABASE_URL.
 
 Security: Never commit .env files, database passwords or API credentials to GitHub.
 
